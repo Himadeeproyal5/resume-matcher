@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background:
+    radial-gradient(circle at 10% 10%, #E0F2FE 0%, transparent 40%),
+    radial-gradient(circle at 90% 20%, #D1FAE5 0%, transparent 40%),
+    radial-gradient(circle at 50% 95%, #EDE9FE 0%, transparent 45%),
+    #FAFAFC;
+  font-family: 'Inter', system-ui, sans-serif;
+  color: #1F2937;
+}

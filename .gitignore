@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.aws-sam/
+.env
+.env.local
+*.log
+.DS_Store
+/frontend/dist
+/backend/dist
